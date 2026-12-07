@@ -1,0 +1,6 @@
+interface:
+  display_name: "宠物复古爆浆表情包"
+  short_description: "上传宠物照片，直接生成低清爆浆、欠揍抽象的方形网感表情包，可选文案"
+  default_prompt: "用 $pet-retro-meme 把我上传的宠物照片直接做成一张 1:1 复古爆浆网感表情包，保留宠物身份，默认无字。"
+policy:
+  allow_implicit_invocation: true
