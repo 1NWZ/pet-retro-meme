@@ -4,6 +4,4 @@ __pycache__/
 .venv/
 .env
 .env.*
-/pet-retro-meme-seedream/config/models.local.json
 /pet-retro-meme/references/images/
-/pet-retro-meme-seedream/references/images/
